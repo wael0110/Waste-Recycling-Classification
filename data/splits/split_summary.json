@@ -1,0 +1,41 @@
+{
+    "dataset": "Garbage Classification",
+    "total_images": 2524,
+    "random_state": 42,
+    "split_ratio": {
+        "training": "70%",
+        "validation": "15%",
+        "testing": "15%"
+    },
+    "counts": {
+        "training": 1766,
+        "validation": 379,
+        "testing": 379
+    },
+    "class_distribution": {
+        "training": {
+            "paper": 416,
+            "glass": 350,
+            "plastic": 336,
+            "metal": 286,
+            "cardboard": 282,
+            "trash": 96
+        },
+        "validation": {
+            "paper": 89,
+            "glass": 75,
+            "plastic": 72,
+            "metal": 62,
+            "cardboard": 61,
+            "trash": 20
+        },
+        "testing": {
+            "paper": 89,
+            "glass": 75,
+            "plastic": 73,
+            "metal": 61,
+            "cardboard": 60,
+            "trash": 21
+        }
+    }
+}
